@@ -1,0 +1,13 @@
+## Requisitos Funcionais
+- [ ] **RF-01** — Receber as imagens de tomografia
+- [ ] **RF-02** — Trazer métricas da decisão do modelo sobre o resultado entregue
+- [ ] **RF-03** — Ter uma interface para a aplicação
+- [ ] **RF-04** — Cadastrar os dados do paciente no banco para o modelo fazer a análise
+- [ ] **RF-05** — Trazer como saída a fatia com o nódulo circulado e o porquê do resultado
+- [ ] **RF-06** — Ser estável e não oscilante
+- [ ] **RF-07** — Salvar o histórico de consulta daquela instância, daquela TC
+- [ ] **RF-08** — Login do médico para segurança
+- [ ] **RF-09** — Pesquisa de protocolo para o médico acessar protocolos anteriores
+- [ ] **RF-10** — Acesso ao histórico e emissão de relatórios pelo médico
+- [ ] **RF-11** — Paciente ter acesso e rastreio do exame usando CPF e protocolo
+- [ ] **RF-12** — Baixar o resultado do exame dado pelo modelo e poder enviar para outros médicos
