@@ -8,6 +8,7 @@
 - [ ] **RNF-08** — Chat em tempo real para falar com o hospital
 - [ ] **RNF-09** — Não exibir o resultado on-line ao paciente se for ruim; nesse caso, orientar reconsulta. Se for bom, exibir normalmente
 <br>
+<br>
 </br>
 - [ ] **RNF-10** — Agenda integrada com os próximos exames
 - [ ] **RNF-11** — Atualizar o modelo sem derrubar o sistema, e de forma rápida
