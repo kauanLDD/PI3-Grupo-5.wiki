@@ -9,4 +9,3 @@
 ---
 
 - [Repositório](https://github.com/user/repo)
-- [Issues](https://github.com/user/repo/issues)
