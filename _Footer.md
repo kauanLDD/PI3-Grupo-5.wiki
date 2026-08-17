@@ -1,5 +1,5 @@
 ## Requisitos Funcionais
-- [x] **RF-01** — Receber as imagens de tomografia
+- [ ] **RF-01** — Receber as imagens de tomografia
 - [ ] **RF-02** — Trazer métricas da decisão do modelo sobre o resultado entregue
 - [ ] **RF-03** — Ter uma interface para a aplicação
 - [ ] **RF-04** — Cadastrar os dados do paciente no banco para o modelo fazer a análise
